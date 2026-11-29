@@ -2,3 +2,5 @@ node_modules/
 dist/
 *.img
 .DS_Store
+docs/*
+!docs/class-diagram.md
